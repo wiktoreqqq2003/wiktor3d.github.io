@@ -1,391 +1,275 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dekoracje świąteczne 3D Wrocław i Ząbkowice Śląskie | awydrukujse.pl</title>
-<meta name="description" content="Dziadki do orzechów, renifery, choinki, aniołki i śnieżynki z druku 3D. Nietłukące się ozdoby w dowolnym kolorze, wycena w 15 min, odbiór osobisty we Wrocławiu lub InPost.">
-<link rel="canonical" href="https://awydrukujse.pl/kategorie/boze_narodzenie.html">
-<link rel="icon" type="image/png" href="../img/Logoskleputr.png">
-<meta property="og:title" content="Dekoracje świąteczne 3D – dziadki do orzechów, renifery, choinki | awydrukujse.pl">
-<meta property="og:description" content="Ozdoby świąteczne z druku 3D w dowolnym kolorze. Wycena w 15 minut.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pl_PL">
-<meta property="og:url" content="https://awydrukujse.pl/kategorie/boze_narodzenie.html">
-<meta property="og:image" content="https://awydrukujse.pl/img/Logoskleputr.png">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://awydrukujse.pl/" },
-        { "@type": "ListItem", "position": 2, "name": "Boże Narodzenie", "item": "https://awydrukujse.pl/kategorie/boze_narodzenie.html" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Czy ozdoby świąteczne z druku 3D się tłuką?", "acceptedAnswer": { "@type": "Answer", "text": "Nie. Wydruki z PLA lub PETG nie tłuką się jak szkło, a do tego są lekkie, więc bezpieczne dla dzieci i zwierząt. Na życzenie drukujemy z PETG, który jest dodatkowo odporny na uderzenia i wilgoć." } },
-        { "@type": "Question", "name": "Czy mogę wybrać kolor ozdób?", "acceptedAnswer": { "@type": "Answer", "text": "Tak, każdy model drukujemy w dowolnym dostępnym kolorze. Wybrane modele można też wydrukować wielokolorowo." } },
-        { "@type": "Question", "name": "Jak zamówić ozdoby i kiedy je dostanę?", "acceptedAnswer": { "@type": "Answer", "text": "Wybierz model w formularzu zamówienia, a wycenę przygotujemy w 15 minut. Gotowe ozdoby wysyłamy Paczkomatem InPost lub kurierem, można też odebrać je osobiście we Wrocławiu. Przed świętami zamawiaj z wyprzedzeniem." } },
-        { "@type": "Question", "name": "Czy do ozdób można używać świeczek z prawdziwym ogniem?", "acceptedAnswer": { "@type": "Answer", "text": "Nie, ale mamy na to sposób: tealighty LED. Prawdziwy ogień odpada, bo materiał może się nagrzać, odkształcić, a nawet spalić. Tealighty LED dają ten sam klimat, są bezpieczne i dostępne w wielu sklepach." } }
-      ]
-    }
-  ]
-}
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
-<style>
-  :root { --red:#c62828; --red-dark:#b71c1c; --green:#2e7d32; --ink:#1c2826; --ink-deep:#1a0505; --muted:#4a5d58; --bg:#f7faf9; --line:#f2d6d6; }
-  * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; scroll-padding-top:90px; }
-  body { margin:0; font-family:'Poppins',sans-serif; color:var(--ink); line-height:1.6; background:var(--bg) radial-gradient(#d0e0db 1.5px, transparent 1.5px) 0 0/30px 30px; }
-  a:focus-visible, button:focus-visible { outline:3px solid var(--green); outline-offset:3px; }
-  section { padding:30px 20px 50px; max-width:1100px; margin:auto; }
-
-  .top-nav { background:#fff; padding:15px 40px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; box-shadow:0 4px 20px rgba(198,40,40,.08); transition:all .3s; }
-  .top-nav.scrolled { padding:8px 40px; box-shadow:0 10px 30px rgba(198,40,40,.12); }
-  .nav-logo-container { display:flex; align-items:center; text-decoration:none; gap:15px; }
-  .nav-logo { height:60px; width:auto; filter:drop-shadow(0 2px 4px rgba(0,0,0,.1)); transition:all .3s; }
-  .top-nav.scrolled .nav-logo { height:45px; }
-  .nav-title { font-size:1.4em; font-weight:800; color:var(--ink); letter-spacing:.5px; margin:0; }
-  .back-btn { color:var(--red); text-decoration:none; font-weight:600; font-size:.95em; }
-  .back-btn:hover { color:var(--red-dark); }
-  .crumbs { max-width:1100px; margin:20px auto 0; padding:0 20px; font-size:.85em; color:var(--muted); }
-  .crumbs a { color:var(--red); text-decoration:none; }
-
-  .hero-wrapper { padding:20px 20px 30px; }
-  .hero-box { position:relative; overflow:hidden; background:#fff; max-width:1100px; margin:auto; border-radius:40px; padding:70px 40px; text-align:center; box-shadow:0 20px 60px rgba(198,40,40,.06); border:1px solid var(--line); }
-  #snow { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
-  .hero-content { position:relative; z-index:1; }
-  .hero-badge { background:#ffebee; color:var(--red); padding:8px 25px; border-radius:30px; font-size:.85em; font-weight:800; display:inline-block; margin-bottom:25px; letter-spacing:1px; }
-  h1 { font-size:3.2em; font-weight:800; color:var(--ink-deep); margin:0 0 20px; line-height:1.15; letter-spacing:-1.5px; }
-  .gradient-text { background:linear-gradient(135deg,var(--red),var(--green)); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; display:inline-block; }
-  .hero-subtitle { font-size:1.15em; color:var(--muted); max-width:700px; margin:0 auto 25px; }
-  .perks { display:flex; flex-wrap:wrap; gap:10px 25px; justify-content:center; font-weight:600; font-size:.95em; color:var(--green); }
-
-  /* Personalizacja: karta + kupon */
-  .perso { position:relative; display:grid; grid-template-columns:1fr 270px; background:#fff; border-radius:28px; margin-bottom:40px; border:1px solid var(--line); box-shadow:0 18px 50px rgba(198,40,40,.08); }
-  .perso::before { content:''; position:absolute; left:0; top:22px; bottom:22px; width:5px; border-radius:0 6px 6px 0; background:linear-gradient(180deg,var(--red),var(--green)); }
-  .perso-main { padding:36px 36px 36px 44px; }
-  .perso-eyebrow { margin:0 0 8px; font-size:.72em; font-weight:800; letter-spacing:3px; text-transform:uppercase; color:var(--green); }
-  .perso h2 { margin:0 0 26px; font-size:1.7em; font-weight:800; line-height:1.2; letter-spacing:-.5px; color:var(--ink-deep); }
-  .perso-items { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:22px; }
-  .perso-item { display:flex; gap:14px; align-items:flex-start; }
-  .perso-ico { flex:none; width:46px; height:46px; border-radius:15px; background:linear-gradient(135deg,#ffebee,#e8f5e9); display:grid; place-items:center; font-size:1.3em; }
-  .perso-item h3 { margin:0 0 2px; font-size:.95em; font-weight:600; color:var(--ink-deep); }
-  .perso-item p { margin:0; font-size:.82em; color:var(--muted); line-height:1.5; }
-
-  .perso-ticket { position:relative; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:6px; padding:30px 24px; color:#fff; border-radius:0 28px 28px 0; background:linear-gradient(145deg,var(--red),var(--red-dark)); }
-  .perso-ticket::before { content:''; position:absolute; left:0; top:18px; bottom:18px; border-left:2px dashed rgba(255,255,255,.55); }
-  .perso-ticket::after { content:''; position:absolute; left:-13px; top:-13px; width:26px; height:26px; border-radius:50%; background:var(--bg); box-shadow:0 calc(100% + 0px) 0 transparent; }
-  .notch-b { position:absolute; left:-13px; bottom:-13px; width:26px; height:26px; border-radius:50%; background:var(--bg); }
-  .ticket-label { font-size:.7em; font-weight:800; letter-spacing:3px; text-transform:uppercase; opacity:.85; }
-  .ticket-big { font-size:1.55em; font-weight:800; line-height:1.15; }
-  .ticket-sub { font-size:.82em; opacity:.9; margin-bottom:10px; }
-  .ticket-btn { display:inline-block; background:#fff; color:var(--red); font-weight:800; font-size:.85em; text-decoration:none; padding:10px 22px; border-radius:40px; transition:all .3s; }
-  .ticket-btn:hover { transform:translateY(-3px); box-shadow:0 10px 22px rgba(0,0,0,.25); }
-
-  .filters { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:35px; }
-  .chip { font:inherit; font-weight:600; font-size:.9em; cursor:pointer; padding:10px 22px; border-radius:30px; border:2px solid var(--line); background:#fff; color:var(--ink); transition:all .25s; }
-  .chip:hover { border-color:var(--red); color:var(--red); }
-  .chip[aria-pressed="true"] { background:var(--red); border-color:var(--red); color:#fff; box-shadow:0 8px 20px rgba(198,40,40,.25); }
-  .chip span { opacity:.7; margin-left:6px; font-weight:400; }
-
-  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:30px; }
-  .card { background:#fff; border-radius:20px; box-shadow:0 10px 30px rgba(198,40,40,.05); overflow:hidden; text-align:center; transition:all .3s; display:flex; flex-direction:column; border:1px solid #f5e6e6; }
-  .card[hidden] { display:none; }
-  .card:hover { transform:translateY(-10px); box-shadow:0 20px 45px rgba(198,40,40,.12); }
-  .img-btn { position:relative; overflow:hidden; cursor:pointer; border:0; border-bottom:3px solid var(--bg); padding:0; background:none; display:block; width:100%; }
-  .img-btn img { width:100%; height:320px; object-fit:cover; display:block; transition:transform .5s; }
-  .img-btn::after { content:'🔍 Powiększ'; position:absolute; inset:0; background:rgba(198,40,40,.75); color:#fff; display:flex; justify-content:center; align-items:center; font-size:1.3em; font-weight:600; opacity:0; transition:opacity .3s; backdrop-filter:blur(2px); }
-  .card:hover .img-btn img { transform:scale(1.08); }
-  .card:hover .img-btn::after, .img-btn:focus-visible::after { opacity:1; }
-  .tag { position:absolute; top:14px; left:14px; z-index:2; background:#fff; color:var(--green); font-size:.75em; font-weight:800; padding:4px 12px; border-radius:20px; box-shadow:0 4px 12px rgba(0,0,0,.12); }
-  .info { padding:25px 20px 20px; flex-grow:1; display:flex; flex-direction:column; justify-content:center; }
-  .model-id { background:rgba(198,40,40,.1); color:var(--red); display:inline-block; padding:6px 18px; border-radius:8px; font-weight:800; font-size:.9em; align-self:center; margin-bottom:15px; }
-  .card h2 { margin:0 0 6px; font-size:1.2em; font-weight:600; color:var(--ink-deep); }
-  .dim { margin:0 0 12px; font-size:.9em; font-weight:400; color:var(--muted); }
-  .price { font-size:1.5em; font-weight:800; color:var(--red); margin-top:auto; }
-  .promo { background:#fff5f5; border-top:1px solid #ffebee; padding:12px; font-size:.85em; color:#9a0007; font-weight:600; min-height:48px; display:flex; align-items:center; justify-content:center; text-align:center; }
-
-  .text-panel { background:#fff; border:1px solid var(--line); border-radius:28px; padding:45px 40px; box-shadow:0 15px 45px rgba(198,40,40,.04); }
-  .text-panel h2 { margin:0 0 15px; font-size:1.8em; color:var(--ink-deep); }
-  .text-panel p { color:var(--muted); margin:0 0 15px; max-width:80ch; }
-  .text-panel .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:25px; }
-  .text-panel h3 { margin:0 0 6px; font-size:1.05em; color:var(--red); }
-  .text-panel .cols p { font-size:.92em; margin:0; }
-
-  .faq h2 { text-align:center; font-size:1.8em; margin:0 0 25px; color:var(--ink-deep); }
-  .faq-list { max-width:800px; margin:auto; }
-  details { background:#fff; margin-bottom:14px; border-radius:16px; border:1px solid #f5e6e6; overflow:hidden; }
-  summary { font-weight:600; padding:18px 22px; cursor:pointer; list-style:none; display:flex; justify-content:space-between; gap:15px; }
-  summary::-webkit-details-marker { display:none; }
-  summary::after { content:'+'; color:var(--red); font-size:1.6em; line-height:1; transition:transform .3s; }
-  details[open] summary::after { transform:rotate(45deg); }
-  details p { padding:0 22px 20px; margin:0; color:var(--muted); }
-
-  .insta { max-width:1100px; margin:0 auto; border-radius:30px; padding:50px 30px; text-align:center; color:#fff; background:linear-gradient(135deg,#833ab4,#fd1d1d 55%,#fcb045); box-shadow:0 20px 50px rgba(131,58,180,.25); }
-  .insta h2 { margin:0 0 10px; font-size:1.9em; font-weight:800; line-height:1.25; }
-  .insta p { margin:0 auto 25px; max-width:650px; }
-  .insta a { display:inline-block; background:#fff; color:#c13584; font-weight:800; text-decoration:none; padding:14px 36px; border-radius:50px; transition:all .3s; }
-  .insta a:hover { transform:translateY(-3px); box-shadow:0 10px 25px rgba(0,0,0,.25); }
-
-  footer { text-align:center; padding:60px 20px; background:#0f1715; color:#fff; border-top:5px solid var(--red); margin-top:60px; }
-  .footer-cta { background:var(--red); color:#fff; padding:16px 40px; border-radius:50px; text-decoration:none; font-size:18px; display:inline-block; font-weight:600; transition:all .3s; }
-  .footer-cta:hover { background:#e53935; transform:translateY(-3px); }
-  footer p { margin:30px 0 0; color:#68867f; font-size:.9em; }
-  .fab { position:fixed; bottom:30px; right:30px; z-index:2001; background:var(--red); color:#fff; width:65px; height:65px; border-radius:50%; display:flex; justify-content:center; align-items:center; font-size:32px; text-decoration:none; box-shadow:0 8px 25px rgba(198,40,40,.4); transition:all .3s; }
-  .fab:hover { transform:scale(1.08); background:var(--red-dark); }
-  .modal { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; justify-content:center; align-items:center; z-index:3000; }
-  .modal img { max-width:90%; max-height:90vh; border-radius:15px; box-shadow:0 10px 40px rgba(0,0,0,.5); }
-
-  @media (max-width:800px) {
-    .perso { grid-template-columns:1fr; }
-    .perso-main { padding:30px 24px 26px 30px; }
-    .perso-ticket { border-radius:0 0 28px 28px; padding:26px 24px; }
-    .perso-ticket::before { left:18px; right:18px; top:0; bottom:auto; border-left:0; border-top:2px dashed rgba(255,255,255,.55); }
-    .perso-ticket::after { left:-13px; top:-13px; }
-    .notch-b { left:auto; right:-13px; bottom:auto; top:-13px; }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5ed">
+  <title>Ozdoby i zestawy bożonarodzeniowe z druku 3D | awydrukujse.pl</title>
+  <meta name="description" content="Choinki, renifery i aniołki z druku 3D. Złóż zestaw z tacką, świecznikiem i 2 lub 3 ozdobami. Wybierz kolor każdego elementu. Odbiór po uzgodnieniu lub wysyłka.">
+  <link rel="canonical" href="https://awydrukujse.pl/kategorie/boze_narodzenie.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://awydrukujse.pl/kategorie/boze_narodzenie.html">
+  <meta property="og:site_name" content="awydrukujse.pl">
+  <meta property="og:title" content="Ozdoby i zestawy bożonarodzeniowe z druku 3D">
+  <meta property="og:description" content="Złóż zestaw z tacką, świecznikiem i 2 lub 3 ozdobami. Wybierz kolor każdego elementu i poproś o wycenę z rabatem.">
+  <meta property="og:image" content="https://awydrukujse.pl/img/pro-swieta-udostepnianie.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Choinka, dziadek do orzechów i renifer z druku 3D">
+  <link rel="icon" type="image/png" sizes="96x96" href="../img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://awydrukujse.pl/"},
+      {"@type": "ListItem", "position": 2, "name": "Ozdoby bożonarodzeniowe", "item": "https://awydrukujse.pl/kategorie/boze_narodzenie.html"}
+    ]
   }
-  @media (max-width:700px) {
-    .top-nav, .top-nav.scrolled { padding:10px 16px; }
-    .nav-title { font-size:1.1em; }
-    .nav-logo { height:42px; }
-    .hero-box { padding:45px 20px; border-radius:28px; }
-    h1 { font-size:2.1em; letter-spacing:-.5px; }
-    .text-panel { padding:30px 22px; }
-    .insta h2 { font-size:1.5em; }
-    .perso h2 { font-size:1.4em; }
+  </script>
+  <link rel="stylesheet" href="../site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"Renifer","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s1"},
+      {"@type":"ListItem","position":2,"name":"Renifer ryflowany","url":"https://awydrukujse.pl/produkty/renifer-ryflowany.html"},
+      {"@type":"ListItem","position":3,"name":"Aniołek","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s3"},
+      {"@type":"ListItem","position":4,"name":"Choinka bubble ryflowana","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s4"},
+      {"@type":"ListItem","position":5,"name":"Choinka bubble","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s5"},
+      {"@type":"ListItem","position":6,"name":"Choinka żeberkowa","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s6"},
+      {"@type":"ListItem","position":7,"name":"Dziadek do orzechów","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s7"},
+      {"@type":"ListItem","position":8,"name":"Dziadek do orzechów ryflowany","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s8"},
+      {"@type":"ListItem","position":9,"name":"Podstawka","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s9"},
+      {"@type":"ListItem","position":10,"name":"Śnieżynki","url":"https://awydrukujse.pl/kategorie/boze_narodzenie.html#model-s10"}
+    ]
   }
-  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } html { scroll-behavior:auto; } }
-</style>
+  </script>
+  <script src="../koszyk.js" defer></script>
+  <script src="../analytics.js" defer></script>
+  <script src="katalog.js" defer></script>
+  <script src="../winter.js" defer></script>
 </head>
-<body>
-
-<nav class="top-nav" id="navbar">
-  <a href="../index.html" class="nav-logo-container">
-    <img src="../img/Logoskleputr.png" alt="Logo awydrukujse" class="nav-logo" width="60" height="60">
-    <p class="nav-title">awydrukujse.pl</p>
-  </a>
-  <a href="../index.html" class="back-btn">← Strona główna</a>
-</nav>
-
-<div class="crumbs"><a href="../index.html">Strona główna</a> / Boże Narodzenie</div>
-
-<header class="hero-wrapper">
-  <div class="hero-box">
-    <canvas id="snow" aria-hidden="true"></canvas>
-    <div class="hero-content">
-      <div class="hero-badge">🎄 KOLEKCJA ŚWIĄTECZNA</div>
-      <h1>Dekoracje świąteczne <span class="gradient-text">z druku 3D</span></h1>
-      <p class="hero-subtitle">Dziadki do orzechów, renifery, choinki, aniołki i śnieżynki. Nietłukące się ozdoby w dowolnym kolorze, drukowane na zamówienie dla klientów z Wrocławia, Ząbkowic Śląskich i całej Polski.</p>
-      <div class="perks"><span>✓ Dowolny kolor</span><span>✓ Druk od 1 sztuki</span><span>✓ Wycena w 15 minut</span></div>
-    </div>
-  </div>
-</header>
-
-<section>
-  <!-- Personalizacja, własne zestawy, rabat i Instagram -->
-  <div class="perso">
-    <div class="perso-main">
-      <p class="perso-eyebrow">Personalizacja</p>
-      <h2>Twoje dekoracje, Twoje zasady</h2>
-      <div class="perso-items">
-        <div class="perso-item">
-          <div class="perso-ico" aria-hidden="true">🎨</div>
-          <div><h3>Dowolny kolor</h3><p>Każdy model wykonamy w kolorze, który pasuje do Twojego wnętrza.</p></div>
-        </div>
-        <div class="perso-item">
-          <div class="perso-ico" aria-hidden="true">📐</div>
-          <div><h3>Różne rozmiary</h3><p>Mała ozdoba czy duża figura? Cena zależy od wymiarów. Poniżej znajdują się modele w podstawowych rozmiarach</p></div>
-        </div>
-        <div class="perso-item">
-          <div class="perso-ico" aria-hidden="true">🎁</div>
-          <div><h3>Własny zestaw</h3><p>Skomponuj kompozycję z kilku modeli. Gotowe inspiracje są na naszym Instagramie.</p></div>
-        </div>
+<body class="collection-page collection-christmas">
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <nav class="wrap nav collection-nav" aria-label="Nawigacja katalogu">
+      <a class="brand" href="/" aria-label="awydrukujse.pl, strona główna"><img src="../img/Logoskleputr.png" alt="" width="42" height="42"><span>awydrukujse<span class="brand-domain">.pl</span></span></a>
+      <div class="nav-actions">
+        <a class="button button-nav" href="/#galeria">Katalog</a>
+        <button class="button button-outline cart-trigger" type="button" data-open-cart hidden>Koszyk <span data-cart-count>0</span></button>
       </div>
+    </nav>
+  </header>
+  <main id="tresc" class="wrap collection-main">
+    <nav class="collection-breadcrumb" aria-label="Ścieżka strony"><a href="/">Strona główna</a> / <span aria-current="page">Ozdoby bożonarodzeniowe</span></nav>
+    <div class="collection-header" data-season-scene="winter">
+      <h1>Ozdoby z&nbsp;druku 3D na&nbsp;Boże&nbsp;Narodzenie</h1>
+      <p>Choinki, renifery, aniołki i&nbsp;dziadki do orzechów możesz zamówić osobno lub w&nbsp;zestawie z&nbsp;tacką i&nbsp;świecznikiem.</p>
+      <a class="button button-primary season-collection-cta winter-collection-cta" href="#zestaw-swiateczny">Złóż zestaw z rabatem</a>
     </div>
-    <div class="perso-ticket">
-      <span class="notch-b" aria-hidden="true"></span>
-      <span class="ticket-label">Zestaw</span>
-      <span class="ticket-big">Atrakcyjna cena</span>
-      <span class="ticket-sub">na własną kompozycję</span>
-      <a class="ticket-btn" href="https://www.instagram.com/awydrukujse/" target="_blank" rel="noopener">Zobacz inspiracje →</a>
+    <section id="zestaw-swiateczny" class="bundle-panel" aria-labelledby="bundleTitle">
+      <div>
+        <h2 id="bundleTitle">Złóż zestaw świąteczny</h2>
+        <p>Dobierz 2 lub 3 ozdoby do tacki i świecznika. Możesz wybrać inny kolor dla każdego elementu. Za zestaw zapłacisz mniej niż za te same elementy osobno. Cenę potwierdzę w wycenie.</p>
+        <p class="field-help">Do świecznika używaj wyłącznie świeczki LED.</p>
+        <noscript><p>Żeby wybrać zestaw, włącz JavaScript lub napisz na <a href="mailto:awydrukujse@gmail.com">awydrukujse@gmail.com</a>.</p></noscript>
+      </div>
+      <form id="bundleForm" class="fields" hidden>
+        <label class="bundle-field">Liczba ozdób
+          <select class="field" name="decorations"><option value="2">2 ozdoby</option><option value="3">3 ozdoby</option></select>
+        </label>
+        <div class="bundle-base-colors">
+          <label class="bundle-field">Kolor tacki
+            <select class="field" data-bundle-color></select>
+          </label>
+          <label class="bundle-field">Kolor świecznika
+            <select class="field" data-bundle-color></select>
+          </label>
+        </div>
+        <div class="bundle-choices">
+          <div class="bundle-choice">
+            <label class="bundle-field">Ozdoba 1
+              <select class="field" data-bundle-choice required><option value="">Wybierz model</option></select>
+            </label>
+            <label class="bundle-field">Kolor ozdoby 1
+              <select class="field" data-bundle-color></select>
+            </label>
+          </div>
+          <div class="bundle-choice">
+            <label class="bundle-field">Ozdoba 2
+              <select class="field" data-bundle-choice required><option value="">Wybierz model</option></select>
+            </label>
+            <label class="bundle-field">Kolor ozdoby 2
+              <select class="field" data-bundle-color></select>
+            </label>
+          </div>
+          <div class="bundle-choice" hidden>
+            <label class="bundle-field">Ozdoba 3
+              <select class="field" data-bundle-choice required disabled><option value="">Wybierz model</option></select>
+            </label>
+            <label class="bundle-field">Kolor ozdoby 3
+              <select class="field" data-bundle-color disabled></select>
+            </label>
+          </div>
+        </div>
+        <button type="submit" class="button button-primary">Dodaj zestaw do koszyka</button>
+      </form>
+    </section>
+    <div class="collection-tools"><p>Minimum zamówienia wynosi 20 zł.</p><div class="collection-filters" role="group" aria-label="Filtr kolekcji"><button type="button" class="button button-outline" data-filter="all" aria-pressed="true">Wszystkie</button><button type="button" class="button button-outline" data-filter="renifery" aria-pressed="false">Renifery</button><button type="button" class="button button-outline" data-filter="choinki" aria-pressed="false">Choinki</button><button type="button" class="button button-outline" data-filter="dziadki" aria-pressed="false">Dziadki do orzechów</button><button type="button" class="button button-outline" data-filter="inne" aria-pressed="false">Pozostałe ozdoby</button></div></div>
+    <div class="work-grid collection-work-grid">
+      <article class="work-card" id="model-s1" data-group="renifery">
+        <button class="photo-button" type="button" data-zoom="../img/renifer.webp" aria-label="Powiększ zdjęcie: Renifer">
+          <img src="../img/pro-renifer.webp" alt="Renifer" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Renifer</h2><span class="collection-price">28 zł / szt.</span></div>
+          <p>Wysokość 20 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S1" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S1#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s2" data-group="renifery">
+        <button class="photo-button" type="button" data-zoom="../img/renifer_ryfel.webp" aria-label="Powiększ zdjęcie: Renifer ryflowany">
+          <img src="../img/renifer_ryfel.webp" alt="Renifer ryflowany" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2><a href="../produkty/renifer-ryflowany.html">Renifer ryflowany</a></h2><span class="collection-price">25 zł / szt.</span></div>
+          <p>Wysokość 15 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S2" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S2#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s3" data-group="inne">
+        <button class="photo-button" type="button" data-zoom="../img/aniolek.webp" aria-label="Powiększ zdjęcie: Aniołek">
+          <img src="../img/pro-aniolek.webp" alt="Aniołek" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Aniołek</h2><span class="collection-price">25 zł / szt.</span></div>
+          <p>Wysokość 13,5 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S3" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S3#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s4" data-group="choinki">
+        <button class="photo-button" type="button" data-zoom="../img/choinka_ryfel.webp" aria-label="Powiększ zdjęcie: Choinka bubble ryflowana">
+          <img src="../img/pro-choinka_ryfel.webp" alt="Choinka bubble ryflowana" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Choinka bubble ryflowana</h2><span class="collection-price">35 zł / szt.</span></div>
+          <p>Wysokość 17,5 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S4" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S4#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s5" data-group="choinki">
+        <button class="photo-button" type="button" data-zoom="../img/choinka_fuzzy.webp" aria-label="Powiększ zdjęcie: Choinka bubble">
+          <img src="../img/pro-choinka_fuzzy.webp" alt="Choinka bubble" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Choinka bubble</h2><span class="collection-price">25 zł / szt.</span></div>
+          <p>Wysokość 15 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S5" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S5#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s6" data-group="choinki">
+        <button class="photo-button" type="button" data-zoom="../img/choinka_zeberkowa.webp" aria-label="Powiększ zdjęcie: Choinka żeberkowa">
+          <img src="../img/pro-choinka_zeberkowa.webp" alt="Choinka żeberkowa" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Choinka żeberkowa</h2><span class="collection-price">26 zł / szt.</span></div>
+          <p>Wysokość 18 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S6" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S6#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s7" data-group="dziadki">
+        <button class="photo-button" type="button" data-zoom="../img/dziadek_beben.webp" aria-label="Powiększ zdjęcie: Dziadek do orzechów">
+          <img src="../img/dziadek_beben.webp" alt="Dziadek do orzechów" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dziadek do orzechów</h2><span class="collection-price">20 zł / szt.</span></div>
+          <p>Wysokość 18 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S7" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S7#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s8" data-group="dziadki">
+        <button class="photo-button" type="button" data-zoom="../img/dziadek_ryfel.webp" aria-label="Powiększ zdjęcie: Dziadek do orzechów ryflowany">
+          <img src="../img/pro-dziadek-640.webp" alt="Dziadek do orzechów ryflowany" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dziadek do orzechów ryflowany</h2><span class="collection-price">25 zł / szt.</span></div>
+          <p>Wysokość 20 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S8" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S8#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s9" data-group="inne">
+        <button class="photo-button" type="button" data-zoom="../img/podstawka.webp" aria-label="Powiększ zdjęcie: Podstawka">
+          <img src="../img/pro-podstawka.webp" alt="Podstawka" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Podstawka</h2><span class="collection-price">30 zł / szt.</span></div>
+          <p>Średnica 22 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S9" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S9#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-s10" data-group="inne">
+        <button class="photo-button" type="button" data-zoom="../img/sniezynki.webp" aria-label="Powiększ zdjęcie: Śnieżynki">
+          <img src="../img/pro-sniezynki.webp" alt="Śnieżynki" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Śnieżynki</h2><span class="collection-price">25 zł / zestaw</span></div>
+          <p>Zestaw 8 sztuk o średnicy 7 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#S10" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=S10#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
     </div>
-  </div>
-
-  <div class="filters" id="filters" role="group" aria-label="Filtruj modele">
-    <button type="button" class="chip" data-cat="all" aria-pressed="true">✨ Wszystkie<span>10</span></button>
-    <button type="button" class="chip" data-cat="renifery" aria-pressed="false">🦌 Renifery<span>2</span></button>
-    <button type="button" class="chip" data-cat="dziadki" aria-pressed="false">🎅 Dziadki do orzechów<span>2</span></button>
-    <button type="button" class="chip" data-cat="choinki" aria-pressed="false">🎄 Choinki<span>3</span></button>
-    <button type="button" class="chip" data-cat="aniolki" aria-pressed="false">👼 Aniołki i inne<span>3</span></button>
-  </div>
-
-  <div class="gallery" id="gallery">
-
-    <!-- S1 -->
-    <article class="card" data-cat="renifery">
-      <button type="button" class="img-btn" data-zoom="../img/renifer.webp" aria-label="Powiększ zdjęcie: Renifer"><span class="tag">Nowość</span><img src="../img/renifer.webp" alt="Renifer wydrukowany w 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S1</div><h2>Renifer</h2><p class="dim">📏 Wysokość: 20 cm</p><div class="price">28 zł</div></div>
-      <div class="promo">Smukła figurka z efektownym porożem</div>
-    </article>
-
-    <!-- S2 -->
-    <article class="card" data-cat="renifery">
-      <button type="button" class="img-btn" data-zoom="../img/renifer_ryfel.webp" aria-label="Powiększ zdjęcie: Renifer ryflowany"><span class="tag">Nowość</span><img src="../img/renifer_ryfel.webp" alt="Renifer ryflowany wydrukowany w 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S2</div><h2>Renifer ryflowany</h2><p class="dim">📏 Wysokość: 15 cm</p><div class="price">25 zł</div></div>
-      <div class="promo">Wzór w delikatne prążki</div>
-    </article>
-
-    <!-- S3 -->
-    <article class="card" data-cat="aniolki">
-      <button type="button" class="img-btn" data-zoom="../img/aniolek.webp" aria-label="Powiększ zdjęcie: Aniołek"><span class="tag">Nowość</span><img src="../img/aniolek.webp" alt="Aniołek, figurka z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S3</div><h2>Aniołek</h2><p class="dim">📏 Wysokość: 13,5 cm</p><div class="price">25 zł</div></div>
-      <div class="promo">Delikatna figurka ze skrzydłami</div>
-    </article>
-
-    <!-- S4 -->
-    <article class="card" data-cat="choinki">
-      <button type="button" class="img-btn" data-zoom="../img/choinka_ryfel.webp" aria-label="Powiększ zdjęcie: Choinka bubble ryflowana"><span class="tag">Nowość</span><img src="../img/choinka_ryfel.webp" alt="Choinka bubble ryflowana z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S4</div><h2>Choinka bubble ryflowana</h2><p class="dim">📏 Wysokość: 17,5 cm</p><div class="price">35 zł</div></div>
-      <div class="promo">Nowoczesny kształt z kulek w prążki</div>
-    </article>
-
-    <!-- S5 -->
-    <article class="card" data-cat="choinki">
-      <button type="button" class="img-btn" data-zoom="../img/choinka_fuzzy.webp" aria-label="Powiększ zdjęcie: Choinka bubble"><span class="tag">Nowość</span><img src="../img/choinka_fuzzy.webp" alt="Choinka bubble z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S5</div><h2>Choinka bubble</h2><p class="dim">📏 Wysokość: 15 cm</p><div class="price">25 zł</div></div>
-      <div class="promo">Chropowata struktura imitująca śnieg</div>
-    </article>
-
-    <!-- S6 -->
-    <article class="card" data-cat="choinki">
-      <button type="button" class="img-btn" data-zoom="../img/choinka_zeberkowa.webp" aria-label="Powiększ zdjęcie: Choinka żeberkowa"><span class="tag">Nowość</span><img src="../img/choinka_zeberkowa.webp" alt="Choinka żeberkowa z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S6</div><h2>Choinka żeberkowa</h2><p class="dim">📏 Wysokość: 18 cm</p><div class="price">26 zł</div></div>
-      <div class="promo">Współczesna choinka z pionowym ryflowaniem</div>
-    </article>
-
-    <!-- S7 -->
-    <article class="card" data-cat="dziadki">
-      <button type="button" class="img-btn" data-zoom="../img/dziadek_beben.webp" aria-label="Powiększ zdjęcie: Dziadek do orzechów"><span class="tag">Nowość</span><img src="../img/dziadek_beben.webp" alt="Dziadek do orzechów z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S7</div><h2>Dziadek do orzechów</h2><p class="dim">📏 Wysokość: 18 cm</p><div class="price">20 zł</div></div>
-      <div class="promo">Dostojny wartownik w wysokiej czapce</div>
-    </article>
-
-    <!-- S8 -->
-    <article class="card" data-cat="dziadki">
-      <button type="button" class="img-btn" data-zoom="../img/dziadek_ryfel.webp" aria-label="Powiększ zdjęcie: Dziadek do orzechów ryflowany"><span class="tag">Nowość</span><img src="../img/dziadek_ryfel.webp" alt="Dziadek do orzechów ryflowany" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S8</div><h2>Dziadek do orzechów ryflowany</h2><p class="dim">📏 Wysokość: 20 cm</p><div class="price">25 zł</div></div>
-      <div class="promo">Paradny mundur i prążkowana faktura</div>
-    </article>
-
-    <!-- S9 -->
-    <article class="card" data-cat="aniolki">
-      <button type="button" class="img-btn" data-zoom="../img/podstawka.webp" aria-label="Powiększ zdjęcie: Podstawka"><span class="tag">Nowość</span><img src="../img/podstawka.webp" alt="Podstawka pod dekoracje z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S9</div><h2>Podstawka</h2><p class="dim">📏 Średnica: 22 cm</p><div class="price">30 zł</div></div>
-      <div class="promo">Dedykowana podstawka pod ozdoby świąteczne</div>
-    </article>
-
-    <!-- S10 -->
-    <article class="card" data-cat="aniolki">
-      <button type="button" class="img-btn" data-zoom="../img/sniezynki.webp" aria-label="Powiększ zdjęcie: Śnieżynki"><span class="tag">Zestaw</span><img src="../img/sniezynki.webp" alt="Zestaw śnieżynek z druku 3D" loading="lazy" width="400" height="320"></button>
-      <div class="info"><div class="model-id">Kod: S10</div><h2>Śnieżynki</h2><p class="dim">📏 Średnica: 7 cm</p><div class="price">25 zł</div></div>
-      <div class="promo">Zestaw zawiera 8 gwiazdek. Chcesz więcej? Napisz do nas!</div>
-    </article>
-
-  </div>
-</section>
-
-<section>
-  <div class="text-panel">
-    <h2>Ozdoby świąteczne, które wrócą na półkę za rok</h2>
-    <p>Każdą ozdobę drukujemy na zamówienie w technologii druku 3D, więc możesz wybrać kolor i ilość. Figurki drukujemy z PLA, czyli lekkiego, ekologicznego tworzywa o ładnym wykończeniu, a na życzenie z wytrzymalszego PETG. Takie ozdoby nie tłuką się jak szklane bombki, dlatego dobrze sprawdzają się w domach z dziećmi i zwierzakami.</p>
-    <p>Mieszkasz we Wrocławiu, Ząbkowicach Śląskich lub w okolicy? Zamówienie możesz odebrać osobiście we Wrocławiu, a do pozostałych miejscowości wysyłamy Paczkomatem InPost lub kurierem. Przed świętami zamawiaj z wyprzedzeniem, bo każdy wydruk powstaje osobno.</p>
-    <div class="cols">
-      <div><h3>Dowolny kolor</h3><p>Biel jak śnieg, klasyczna czerwień, zieleń choinki albo coś, co pasuje do Twojego wnętrza.</p></div>
-      <div><h3>Wycena w 15 minut</h3><p>Wybierasz model w formularzu, a my odpisujemy z ceną i terminem. Wycena jest darmowa i niezobowiązująca.</p></div>
-      <div><h3>Własny pomysł</h3><p>Masz własny model lub zdjęcie ozdoby? Wydrukujemy też gotowy plik STL, możesz go dołączyć w formularzu.</p></div>
-      <div><h3>Tylko świeczki LED</h3><p>Ozdoby pięknie wyglądają z podświetleniem, ale używaj wyłącznie tealightów LED. Prawdziwy płomień może spalić materiał. Tealighty LED kupisz w wielu sklepach lub u nas.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="faq">
-  <h2>Pytania o ozdoby świąteczne</h2>
-  <div class="faq-list">
-    <details><summary>Czy ozdoby świąteczne z druku 3D się tłuką?</summary><p>Nie. Wydruki z PLA lub PETG nie tłuką się jak szkło, a do tego są lekkie, więc bezpieczne dla dzieci i zwierząt. Na życzenie drukujemy z PETG, który jest dodatkowo odporny na uderzenia i wilgoć.</p></details>
-    <details><summary>Czy mogę wybrać kolor ozdób?</summary><p>Tak, każdy model drukujemy w dowolnym dostępnym kolorze. Wybrane modele można też wydrukować wielokolorowo.</p></details>
-    <details><summary>Jak zamówić ozdoby i kiedy je dostanę?</summary><p>Wybierz model w formularzu zamówienia, a wycenę przygotujemy w 15 minut. Gotowe ozdoby wysyłamy Paczkomatem InPost lub kurierem, można też odebrać je osobiście we Wrocławiu. Przed świętami zamawiaj z wyprzedzeniem.</p></details>
-    <details><summary>Czy do ozdób można używać świeczek z prawdziwym ogniem?</summary><p>Nie, ale mamy na to sposób: tealighty LED. Prawdziwy ogień odpada, bo materiał może się nagrzać, odkształcić, a nawet spalić. Tealighty LED dają ten sam klimat, są bezpieczne i dostępne w wielu sklepach oraz u nas.</p></details>
-  </div>
-</section>
-
-<div class="insta">
-  <h2>📸 Chcesz stworzyć własny zestaw z rabatem?</h2>
-  <p>Każdy model wydrukujemy dla Ciebie w wybranym kolorze i rozmiarze (cena zależy od wymiarów). Tworząc własny zestaw dekoracji, zawsze zyskujesz atrakcyjny rabat! Zobacz gotowe inspiracje i najnowsze realizacje na naszym Instagramie.</p>
-  <a href="https://www.instagram.com/awydrukujse/" target="_blank" rel="noopener">Odwiedź @awydrukujse</a>
-</div>
-
-<footer>
-  <a class="footer-cta" href="../index.html#zamowienie">🛒 Złóż zamówienie na te modele</a>
-  <p>&copy; 2026 awydrukujse.pl - Wszystkie prawa zastrzeżone</p>
-</footer>
-
-<a href="../index.html#zamowienie" class="fab" title="Złóż zamówienie" aria-label="Złóż zamówienie">🛒</a>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Powiększone zdjęcie"><img id="modalImg" src="" alt="Powiększone zdjęcie"></div>
-
-<script>
-  /* Filtry */
-  const chips = document.querySelectorAll('.chip'), cards = document.querySelectorAll('.card');
-  document.getElementById('filters').addEventListener('click', e => {
-    const b = e.target.closest('.chip'); if (!b) return;
-    chips.forEach(c => c.setAttribute('aria-pressed', c === b));
-    cards.forEach(c => c.hidden = b.dataset.cat !== 'all' && c.dataset.cat !== b.dataset.cat);
-  });
-
-  /* Powiększanie zdjęć */
-  const modal = document.getElementById('modal');
-  document.getElementById('gallery').addEventListener('click', e => {
-    const z = e.target.closest('[data-zoom]'); if (!z) return;
-    document.getElementById('modalImg').src = z.dataset.zoom;
-    modal.style.display = 'flex';
-  });
-  modal.addEventListener('click', () => modal.style.display = 'none');
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') modal.style.display = 'none'; });
-
-  /* Menu */
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50), { passive: true });
-
-  /* Śnieg */
-  (function () {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const c = document.getElementById('snow'), ctx = c.getContext('2d');
-    let w, h, flakes = [];
-    function size() {
-      const r = c.parentElement.getBoundingClientRect();
-      w = c.width = r.width; h = c.height = r.height;
-      flakes = Array.from({ length: Math.round(w / 14) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 2.6 + 1, s: Math.random() * .7 + .3, d: Math.random() * 6.28 }));
-    }
-    (function tick() {
-      ctx.clearRect(0, 0, w, h);
-      flakes.forEach(f => {
-        f.y += f.s; f.d += .01; f.x += Math.sin(f.d) * .4;
-        if (f.y > h + 5) { f.y = -5; f.x = Math.random() * w; }
-        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.28); ctx.fillStyle = 'rgba(120,170,190,.45)'; ctx.fill();
-      });
-      requestAnimationFrame(tick);
-    })();
-    size(); window.addEventListener('resize', size);
-  })();
-</script>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <div class="footer-main"><div><p class="eyebrow">Kontakt</p><h2>Masz pytanie o model?</h2><a class="button button-primary" href="/#zamowienie">Zamów wycenę</a></div>
+    <div class="footer-contact"><a href="tel:+48508860405">508 860 405</a><a href="mailto:awydrukujse@gmail.com">awydrukujse@gmail.com</a><p>Wrocław i Ząbkowice Śląskie · wysyłka w całej Polsce</p></div></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> awydrukujse.pl</span><a href="/#galeria">Wszystkie kolekcje</a></div>
+  </div></footer>
+  <dialog class="dialog image-dialog" id="imageDialog" aria-label="Powiększenie zdjęcia">
+    <div class="image-dialog-inner"><form method="dialog"><button type="submit" class="close-button" aria-label="Zamknij zdjęcie">×</button></form><img alt=""></div>
+  </dialog>
 </body>
 </html>
