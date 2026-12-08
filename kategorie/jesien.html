@@ -1,546 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JMW6TQL3YB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-JMW6TQL3YB');
-</script>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jesienne dekoracje 3D - awydrukujse.pl</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,800&display=swap" rel="stylesheet">
-<style>
-   html {
-     scroll-behavior: smooth;
-   }
-   body {
-     margin: 0;
-     font-family: 'Poppins', sans-serif;
-     color: #3e2723;
-     line-height: 1.6;
-     background-color: #fdfbf7;
-     background-image: radial-gradient(#e0d5c1 1.5px, transparent 1.5px);
-     background-size: 30px 30px;
-   }
-   .top-nav {
-     background: #ffffff;
-     padding: 15px 40px;
-     display: flex;
-     justify-content: space-between;
-     align-items: center;
-     position: sticky;
-     top: 0;
-     z-index: 1000;
-     box-shadow: 0 4px 20px rgba(184, 92, 56, 0.08);
-     transition: all 0.3s ease;
-   }
-   .top-nav.scrolled {
-     padding: 8px 40px;
-     box-shadow: 0 10px 30px rgba(184, 92, 56, 0.12);
-     background: rgba(255, 255, 255, 0.98);
-   }
-   .nav-logo-container {
-     display: flex;
-     align-items: center;
-     text-decoration: none;
-     gap: 15px;
-   }
-   .nav-logo {
-     height: 60px;
-     width: auto;
-     filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
-     transition: all 0.3s ease;
-   }
-   .top-nav.scrolled .nav-logo {
-     height: 45px;
-   }
-   .nav-title {
-     font-size: 1.4em;
-     font-weight: 800;
-     color: #3e2723;
-     letter-spacing: 0.5px;
-     margin: 0;
-   }
-   .back-btn {
-     color: #b85c38;
-     text-decoration: none;
-     font-weight: 600;
-     font-size: 0.95em;
-     transition: color 0.3s ease;
-     display: flex;
-     align-items: center;
-     gap: 8px;
-   }
-   .back-btn:hover {
-     color: #e27d60;
-   }
-   .hero-wrapper {
-     padding: 60px 20px;
-     display: flex;
-     justify-content: center;
-   }
-   .hero-box {
-     background: #ffffff;
-     max-width: 1100px;
-     width: 100%;
-     border-radius: 40px;
-     padding: 80px 40px;
-     text-align: center;
-     box-shadow: 0 20px 60px rgba(184, 92, 56, 0.06);
-     border: 1px solid #f2e9e1;
-   }
-   .hero-badge {
-     background: #fceade;
-     color: #b85c38;
-     padding: 8px 25px;
-     border-radius: 30px;
-     font-size: 0.85em;
-     font-weight: 800;
-     display: inline-block;
-     margin-bottom: 25px;
-     letter-spacing: 1px;
-     text-transform: uppercase;
-   }
-   .hero-title {
-     font-size: 3.5em;
-     font-weight: 800;
-     color: #2c1810;
-     margin: 0 0 20px 0;
-     line-height: 1.15;
-     letter-spacing: -1.5px;
-   }
-   .gradient-text {
-     background: linear-gradient(135deg, #b85c38, #e27d60);
-     -webkit-background-clip: text;
-     -webkit-text-fill-color: transparent;
-     display: inline-block;
-   }
-   .hero-subtitle {
-     font-size: 1.2em;
-     color: #6d4c41;
-     max-width: 650px;
-     margin: 0 auto 30px auto;
-     line-height: 1.7;
-   }
-   section {
-     padding: 40px 20px 70px;
-     max-width: 1100px;
-     margin: auto;
-   }
-
-   /* --- KAFELEK PERSONALIZACJI Z POWIĘKSZONĄ PALETĄ PO PRAWEJ STRONIE --- */
-   .custom-banner {
-     background: linear-gradient(135deg, #ffffff 0%, #fff8f3 100%);
-     border: 1px solid #fceade;
-     border-left: 6px solid #b85c38;
-     border-radius: 24px;
-     padding: 30px;
-     margin-bottom: 40px;
-     box-shadow: 0 10px 30px rgba(184, 92, 56, 0.06);
-     display: flex;
-     align-items: center;
-     justify-content: space-between;
-     gap: 30px;
-   }
-   .custom-banner-content {
-     flex: 1;
-   }
-   .custom-banner-content h2 {
-     margin: 0 0 8px 0;
-     font-size: 1.35em;
-     color: #2c1810;
-     font-weight: 800;
-   }
-   .custom-banner-content p {
-     margin: 0;
-     color: #6d4c41;
-     font-size: 0.98em;
-     line-height: 1.6;
-   }
-
-   .color-swatches-container {
-     display: flex;
-     flex-direction: column;
-     align-items: center;
-     flex-shrink: 0;
-   }
-   .swatches-title {
-     font-size: 0.85em;
-     font-weight: 800;
-     color: #b85c38;
-     text-transform: uppercase;
-     letter-spacing: 0.8px;
-     margin-bottom: 10px;
-   }
-   .color-swatches-box {
-     display: grid;
-     grid-template-columns: repeat(4, 1fr);
-     gap: 12px;
-     background: #ffffff;
-     padding: 16px 20px;
-     border-radius: 20px;
-     border: 1px solid #f2e9e1;
-     box-shadow: 0 4px 15px rgba(184, 92, 56, 0.08);
-     align-items: center;
-     justify-items: center;
-   }
-   .swatch {
-     width: 32px;
-     height: 32px;
-     border-radius: 50%;
-     box-shadow: inset 0 0 3px rgba(0,0,0,0.2), 0 3px 6px rgba(0,0,0,0.12);
-     transition: transform 0.2s ease, box-shadow 0.2s ease;
-     cursor: pointer;
-   }
-   .swatch:hover {
-     transform: scale(1.25);
-     box-shadow: 0 5px 12px rgba(0,0,0,0.25);
-   }
-   .swatch.white   { background-color: #ffffff; border: 1px solid #dcdcdc; }
-   .swatch.black   { background-color: #1a1a1a; }
-   .swatch.beige   { background-color: #e5cca9; }
-   .swatch.orange  { background-color: #e06d39; }
-   .swatch.green   { background-color: #2d4a3e; }
-   .swatch.gray    { background-color: #808080; }
-   .swatch.brown   { background-color: #8a5e2b; }
-
-   @media (max-width: 768px) {
-     .custom-banner {
-       flex-direction: column;
-       text-align: center;
-       padding: 25px 20px;
-     }
-     .color-swatches-container {
-       margin-top: 15px;
-     }
-   }
-   /* ------------------------------------------------------------------ */
-
-   .gallery {
-     display: grid;
-     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-     gap: 30px;
-   }
-   .card {
-     background: white;
-     border-radius: 20px;
-     box-shadow: 0 10px 30px rgba(184, 92, 56, 0.05);
-     overflow: hidden;
-     text-align: center;
-     transition: all 0.3s ease;
-     display: flex;
-     flex-direction: column;
-     height: 100%;
-     border: 1px solid #f4ece4;
-   }
-   .card:hover {
-     transform: translateY(-10px);
-     box-shadow: 0 20px 45px rgba(184, 92, 56, 0.12);
-   }
-   .image-wrapper {
-     position: relative;
-     overflow: hidden;
-     cursor: pointer;
-     border-bottom: 3px solid #fdfbf7;
-   }
-   .image-wrapper img {
-     width: 100%;
-     height: 320px;
-     object-fit: cover;
-     display: block;
-     transition: transform 0.5s ease;
-   }
-   .image-wrapper::after {
-     content: '🔍 Powiększ';
-     position: absolute;
-     inset: 0;
-     background: rgba(184, 92, 56, 0.75);
-     color: white;
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     font-size: 1.3em;
-     font-weight: 600;
-     opacity: 0;
-     transition: opacity 0.3s ease;
-     backdrop-filter: blur(2px);
-   }
-   .card:hover .image-wrapper img {
-     transform: scale(1.08);
-   }
-   .card:hover .image-wrapper::after {
-     opacity: 1;
-   }
-   .model-info-container {
-     padding: 25px 20px;
-     flex-grow: 1;
-     display: flex;
-     flex-direction: column;
-   }
-   .model-id {
-     background: rgba(184, 92, 56, 0.1);
-     color: #b85c38;
-     display: inline-block;
-     padding: 6px 18px;
-     border-radius: 8px;
-     font-weight: 800;
-     font-size: 0.9em;
-     align-self: center;
-     margin-bottom: 15px;
-   }
-   .card h3 {
-     margin: 0 0 10px 0;
-     font-size: 1.25em;
-     font-weight: 600;
-     color: #2c1810;
-   }
-   .card .price {
-     font-size: 1.5em;
-     font-weight: 800;
-     color: #b85c38;
-     margin-top: auto;
-     margin-bottom: 10px;
-   }
-   .promo-box {
-     background: #fff8f3;
-     border-top: 1px solid #fceade;
-     padding: 12px;
-     font-size: 0.85em;
-     color: #8c4327;
-     font-weight: 600;
-     min-height: 40px;
-     display: flex;
-     align-items: center;
-     justify-content: center;
-   }
-   .fab-container {
-     position: fixed;
-     bottom: 30px;
-     right: 30px;
-     display: flex;
-     align-items: center;
-     z-index: 2001;
-   }
-   .fab-button {
-     background: #b85c38;
-     color: white;
-     width: 65px;
-     height: 65px;
-     border-radius: 50%;
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     font-size: 32px;
-     text-decoration: none;
-     box-shadow: 0 8px 25px rgba(184, 92, 56, 0.4);
-     transition: all 0.3s ease;
-   }
-   .fab-button:hover {
-     transform: scale(1.08);
-     background: #a04e2e;
-   }
-   footer {
-     text-align: center;
-     padding: 60px 20px;
-     background: #1c100b;
-     color: #fff;
-     border-top: 5px solid #b85c38;
-   }
-   .footer-cta {
-     background: #b85c38;
-     color: white;
-     padding: 16px 40px;
-     border-radius: 50px;
-     text-decoration: none;
-     font-size: 18px;
-     display: inline-block;
-     font-weight: 600;
-     transition: all 0.3s ease;
-   }
-   .footer-cta:hover {
-     background: #d46a43;
-     transform: translateY(-3px);
-   }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f5">
+  <title>Jesienne dekoracje z druku 3D | awydrukujse.pl</title>
+  <meta name="description" content="Ryflowane i gładkie dynie oraz wazony. Wybierz gotowy rozmiar lub opisz swój w zapytaniu.">
+  <link rel="canonical" href="https://awydrukujse.pl/kategorie/jesien.html">
+  <link rel="icon" type="image/png" sizes="96x96" href="../img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"Wazon","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-00"},
+      {"@type":"ListItem","position":2,"name":"Dynia nr 1","url":"https://awydrukujse.pl/produkty/dynia-ryflowana.html"},
+      {"@type":"ListItem","position":3,"name":"Dynia nr 2","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-02"},
+      {"@type":"ListItem","position":4,"name":"Dynia nr 3","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-03"},
+      {"@type":"ListItem","position":5,"name":"Dynia nr 4","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-04"},
+      {"@type":"ListItem","position":6,"name":"Dynia nr 5","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-05"},
+      {"@type":"ListItem","position":7,"name":"Dynia nr 6","url":"https://awydrukujse.pl/kategorie/jesien.html#model-jes-06"}
+    ]
+  }
+  </script>
+  <script src="../koszyk.js" defer></script>
+  <script src="../analytics.js" defer></script>
+  <script src="katalog.js" defer></script>
+  <script src="../winter.js" defer></script>
 </head>
-<body>
-<nav class="top-nav" id="navbar">
-<a href="../index.html" class="nav-logo-container">
-<img src="../img/Logoskleputr.png" alt="Logo awydrukujse" class="nav-logo">
-<p class="nav-title">awydrukujse.pl</p>
-</a>
-<a href="../index.html" class="back-btn">
-   ← Powrót do strony głównej
-</a>
-</nav>
-<section class="hero-wrapper">
-<div class="hero-box">
-<div class="hero-badge">🍁 KOLEKCJA SEZONOWA</div>
-<h1 class="hero-title">
-      Jesienne Dekoracje <span class="gradient-text">3D</span>
-</h1>
-<p class="hero-subtitle">
-     Ociepl swoje wnętrze wyjątkowymi akcesoriami. Od klimatycznych dyń po stylowe wazony – wszystko drukowane z dbałością o każdy detal.
-</p>
-</div>
-</section>
-
-<section>
-<!-- KAFELEK PERSONALIZACJI -->
-<div class="custom-banner">
-  <div class="custom-banner-content">
-    <h2>Stwórz dynię idealnie dopasowaną do siebie!</h2>
-    <p>Każdy model może zostać spersonalizowany – wybierz rozmiar i kolor.<br>Istnieje również możliwość przygotowania miejsca na świeczkę LED typu tealight.<br>Najlepszy efekt podświetlenia uzyskasz w jaśniejszych kolorach.</p>
-  </div>
-  
-  <div class="color-swatches-container">
-    <div class="swatches-title">Dostępne kolory</div>
-    <div class="color-swatches-box">
-      <span class="swatch white" title="Biały"></span>
-      <span class="swatch black" title="Czarny"></span>
-      <span class="swatch beige" title="Beżowy"></span>
-      <span class="swatch orange" title="Pomarańczowy"></span>
-      <span class="swatch green" title="Ciemny zielony"></span>
-      <span class="swatch gray" title="Szary"></span>
-      <span class="swatch brown" title="Brązowy"></span>
+<body class="collection-page collection-autumn">
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <nav class="wrap nav collection-nav" aria-label="Nawigacja katalogu">
+      <a class="brand" href="/" aria-label="awydrukujse.pl, strona główna"><img src="../img/Logoskleputr.png" alt="" width="42" height="42"><span>awydrukujse<span class="brand-domain">.pl</span></span></a>
+      <div class="nav-actions">
+        <a class="button button-nav" href="/#galeria">Katalog</a>
+        <button class="button button-outline cart-trigger" type="button" data-open-cart hidden>Koszyk <span data-cart-count>0</span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="tresc" class="wrap collection-main">
+    <nav class="collection-breadcrumb" aria-label="Ścieżka strony"><a href="/">Strona główna</a> / <a href="/#galeria">Katalog</a> / Jesienne dekoracje</nav>
+    <div class="collection-header" data-season-scene="autumn">
+      <h1>Jesienne dekoracje</h1>
+      <p>Ryflowane i gładkie dynie oraz wazony. Wybierz gotowy rozmiar lub opisz swój w zapytaniu.</p>
+      <a class="button button-primary season-collection-cta" href="#jesienne-modele" data-season-only="autumn" hidden>Zobacz dynie i wazony</a>
     </div>
-  </div>
-</div>
-
-<div class="gallery">
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/wazon1.jpg')">
-<img src="../img/wazon1.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-00</div>
-<h3>Wazon</h3>
-<div class="price">36 zł</div>
-</div>
-<div class="promo-box">Rozmiar ze zdjęcia: 20 cm. Robimy też na wymiar(max. 26 cm). Daj znać, jaki potrzebujesz! ✨</div>
-</div>
-   
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_wysoka_duza.jpg')">
-<img src="../img/dynia_wysoka_duza.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-01</div>
-<h3>Dynia nr 1</h3>
-<div class="price">30 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 16 cm<br>• Szerokość: 14 cm</p></div>
-</div>
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_okragla_srednia.jpg')">
-<img src="../img/dynia_okragla_srednia.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-02</div>
-<h3>Dynia nr 2</h3>
-<div class="price">30 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 9 cm<br>• Szerokość: 14 cm</p></div>
-</div>
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_okragla_ryfel.jpg')">
-<img src="../img/dynia_okragla_ryfel.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-03</div>
-<h3>Dynia nr 3</h3>
-<div class="price">25 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 9 cm<br>• Szerokość: 12 cm</p></div>
-</div>
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_wysoka_ryfel.jpg')">
-<img src="../img/dynia_wysoka_ryfel.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-04</div>
-<h3>Dynia nr 4</h3>
-<div class="price">22 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 16 cm<br>• Szerokość: 8 cm</p></div>
-</div>
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_okragla_mala.jpg')">
-<img src="../img/dynia_okragla_mala.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-05</div>
-<h3>Dynia nr 5</h3>
-<div class="price">15 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 7 cm<br>• Szerokość: 10 cm</p></div>
-</div>
-
-<div class="card">
-<div class="image-wrapper" onclick="openModal('../img/dynia_wysoka_srednia.jpg')">
-<img src="../img/dynia_wysoka_srednia.jpg" alt="Wazon">
-</div>
-<div class="model-info-container">
-<div class="model-id">ID: #JES-06</div>
-<h3>Dynia nr 6</h3>
-<div class="price">22 zł</div>
-</div>
-<div class="promo-box"><p>• Wysokość: 15 cm<br>• Szerokość: 10 cm</p></div>
-</div>
-</div>
-</section>
-
-   
-<footer>
-<a class="footer-cta" href="../index.html#zamowienie">🛒 Złóż zamówienie na te modele</a>
-<p style="margin-top:30px; color:#8d786d; font-size:0.9em;">&copy; 2026 awydrukujse.pl - Wszystkie prawa zastrzeżone</p>
-</footer>
-<div class="fab-container">
-<a href="../index.html#zamowienie" class="fab-button" title="Złóż zamówienie">
-   🛒
-</a>
-</div>
-<script>
- window.addEventListener('scroll', () => {
-   const navbar = document.getElementById('navbar');
-   if (window.scrollY > 50) {
-     navbar.classList.add('scrolled');
-   } else {
-     navbar.classList.remove('scrolled');
-   }
- });
- function openModal(src) {
-   const modal = document.createElement('div');
-   modal.style.position = 'fixed';
-   modal.style.inset = '0';
-   modal.style.background = 'rgba(0,0,0,0.85)';
-   modal.style.display = 'flex';
-   modal.style.justifyContent = 'center';
-   modal.style.alignItems = 'center';
-   modal.style.zIndex = '3000';
-   modal.onclick = () => modal.remove();
-   const img = document.createElement('img');
-   img.src = src;
-   img.style.maxWidth = '90%';
-   img.style.maxHeight = '90vh';
-   img.style.borderRadius = '15px';
-   img.style.boxShadow = '0 10px 40px rgba(0,0,0,0.5)';
-   modal.appendChild(img);
-   document.body.appendChild(modal);
- }
-</script>
+    <div class="collection-tools"><p>Minimum zamówienia wynosi 20 zł.</p></div>
+    <div id="jesienne-modele" class="work-grid collection-work-grid">
+      <article class="work-card" id="model-jes-00">
+        <button class="photo-button" type="button" data-zoom="../img/wazon1.jpg" aria-label="Powiększ zdjęcie: Wazon">
+          <img src="../img/pro-wazon1.webp" alt="Wazon" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Wazon</h2><span class="collection-price">36 zł / szt.</span></div>
+          <p>Wysokość 20 cm. Możliwy wydruk na wymiar do 26 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-00" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-00#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-01">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_wysoka_duza.jpg" aria-label="Powiększ zdjęcie: Dynia nr 1">
+          <img src="../img/pro-dynia_wysoka_duza.webp" alt="Dynia nr 1" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2><a href="../produkty/dynia-ryflowana.html">Dynia nr 1</a></h2><span class="collection-price">30 zł / szt.</span></div>
+          <p>Wysokość 16 cm, szerokość 14 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-01" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-01#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-02">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_okragla_srednia.jpg" aria-label="Powiększ zdjęcie: Dynia nr 2">
+          <img src="../img/pro-dynia_okragla_srednia.webp" alt="Dynia nr 2" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dynia nr 2</h2><span class="collection-price">30 zł / szt.</span></div>
+          <p>Wysokość 9 cm, szerokość 14 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-02" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-02#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-03">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_okragla_ryfel.jpg" aria-label="Powiększ zdjęcie: Dynia nr 3">
+          <img src="../img/pro-dynia_okragla_ryfel.webp" alt="Dynia nr 3" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dynia nr 3</h2><span class="collection-price">25 zł / szt.</span></div>
+          <p>Wysokość 9 cm, szerokość 12 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-03" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-03#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-04">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_wysoka_ryfel.jpg" aria-label="Powiększ zdjęcie: Dynia nr 4">
+          <img src="../img/pro-dynia_wysoka_ryfel.webp" alt="Dynia nr 4" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dynia nr 4</h2><span class="collection-price">22 zł / szt.</span></div>
+          <p>Wysokość 16 cm, szerokość 8 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-04" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-04#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-05">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_okragla_mala.jpg" aria-label="Powiększ zdjęcie: Dynia nr 5">
+          <img src="../img/pro-dynia_okragla_mala.webp" alt="Dynia nr 5" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dynia nr 5</h2><span class="collection-price">15 zł / szt.</span></div>
+          <p>Wysokość 7 cm, szerokość 10 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-05" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-05#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+      <article class="work-card" id="model-jes-06">
+        <button class="photo-button" type="button" data-zoom="../img/dynia_wysoka_srednia.jpg" aria-label="Powiększ zdjęcie: Dynia nr 6">
+          <img src="../img/pro-dynia_wysoka_srednia.webp" alt="Dynia nr 6" loading="lazy" decoding="async">
+          <span class="zoom-mark" aria-hidden="true">+</span>
+        </button>
+        <div class="work-copy">
+          <div><div class="collection-name"><h2>Dynia nr 6</h2><span class="collection-price">22 zł / szt.</span></div>
+          <p>Wysokość 15 cm, szerokość 10 cm.</p></div>
+          <div class="product-actions">
+            <button type="button" class="button button-outline" data-add-model="#JES-06" hidden>Dodaj do koszyka</button>
+            <a class="text-button" href="/?model=JES-06#zamowienie">Wyceń ten model</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <aside class="collection-note"><h2>Spersonalizuj dynię</h2><p>Możesz zmienić rozmiar i kolor. Mogę też przygotować miejsce na świeczkę LED. Podświetlenie widać najlepiej w jaśniejszych kolorach.</p></aside>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <div class="footer-main"><div><p class="eyebrow">Kontakt</p><h2>Masz pytanie o model?</h2><a class="button button-primary" href="/#zamowienie">Zamów wycenę</a></div>
+    <div class="footer-contact"><a href="tel:+48508860405">508 860 405</a><a href="mailto:awydrukujse@gmail.com">awydrukujse@gmail.com</a><p>Wrocław i Ząbkowice Śląskie · wysyłka w całej Polsce</p></div></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> awydrukujse.pl</span><a href="/#galeria">Wszystkie kolekcje</a></div>
+  </div></footer>
+  <dialog class="dialog image-dialog" id="imageDialog" aria-label="Powiększenie zdjęcia">
+    <div class="image-dialog-inner"><form method="dialog"><button type="submit" class="close-button" aria-label="Zamknij zdjęcie">×</button></form><img alt=""></div>
+  </dialog>
 </body>
 </html>
